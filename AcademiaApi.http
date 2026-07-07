@@ -1,0 +1,15 @@
+### Testar a listagem de exercícios (GET)
+GET http://localhost:5074/api/treino
+
+###
+
+### Testar o cadastro de um exercício novo (POST)
+POST http://localhost:5074/api/treino
+Content-Type: application/json
+
+{
+  "nome": "Supino Reto",
+  "serie": 4,
+  "repeticao": 10,
+  "carga": 80
+}
